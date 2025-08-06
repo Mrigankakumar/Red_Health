@@ -1,0 +1,35 @@
+{
+  "timestamp": "2025-08-06 20:26:17",
+  "summary": {
+    "total_amount": 10000,
+    "total_allocated": 10000,
+    "agent_count": 4
+  },
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 4422,
+      "justification": "excellent performance, strong loyalty, high target achievement, handling many active clients"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 1046,
+      "justification": "balanced contribution"
+    },
+    {
+      "id": "A3",
+      "assignedDiscount": 2857,
+      "justification": "balanced contribution"
+    },
+    {
+      "id": "A4",
+      "assignedDiscount": 1675,
+      "justification": "handling many active clients"
+    }
+  ],
+  "statistics": {
+    "average_allocation": 2500.0,
+    "highest_allocation": 4422,
+    "lowest_allocation": 1046
+  }
+}
